@@ -1,0 +1,24 @@
+# Private code, notes, and paper sources
+/analysis/
+/baselines/
+/visualization/
+/docs/
+/notes/
+/latex/
+/backup/
+
+# Data, models, and experiment outputs (directories or symlinks)
+/data/
+/models
+/outputs
+*.log
+
+# Python caches
+__pycache__/
+*.py[cod]
+.ruff_cache/
+
+# Local configuration and editor settings
+.env
+.vscode/
+.claude/
